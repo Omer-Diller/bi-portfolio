@@ -40,11 +40,11 @@ Streamlit (מציג טבלה + גרף + הסבר)
 ```python
 from google.cloud import bigquery
 
-client = bigquery.Client(project="wallabi-169712")
+client = bigquery.Client(project="wallabi-my_project")
 
 query = """
 SELECT *
-FROM `wallabi-169712.Walla_Daily_Reports.TempIntermediate_WallaProperties`
+FROM `wallabi-my_project.Walla_Daily_Reports.TempIntermediate_WallaProperties`
 LIMIT 3
 """
 
@@ -65,7 +65,7 @@ print(df)
 ### מה עשינו:
 1. נכנסנו ל-aistudio.google.com עם חשבון Google
 2. לחצנו **API Keys** בתפריט השמאלי
-3. בחרנו את הפרויקט הקיים `wallabi-169712`
+3. בחרנו את הפרויקט הקיים `wallabi-my_project`
 4. לחצנו **Create API key in existing project**
 5. העתקנו את המפתח — נראה כך: `AIzaSy...`
 
@@ -339,7 +339,7 @@ GEMINI_API_KEY = "AIza..."
 
 [gcp_service_account]
 type = "service_account"
-project_id = "wallabi-169712"
+project_id = "wallabi-my_project"
 private_key = "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
 client_email = "streamlit-dashboard@wallabi-169712.iam.gserviceaccount.com"
 ...
